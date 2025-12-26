@@ -1,0 +1,27 @@
+# Projects (separate git repos)
+projects/
+shared-configs/
+
+# Python
+.venv*/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Backups
+.env_backups/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Dropbox
+.dropbox*
