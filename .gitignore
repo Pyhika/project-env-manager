@@ -25,3 +25,7 @@ __pycache__/
 
 # Dropbox
 .dropbox*
+
+# Claude
+.claude/
+.claude/settings.local.json
