@@ -1,0 +1,15 @@
+# Environment variables
+.env
+.env.local
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+tmp/
+.DS_Store
+
+# Individual project repositories (managed separately)
+projects/*/
+!projects/.gitkeep
